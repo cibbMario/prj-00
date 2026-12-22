@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ELECTRIC PLAYGROUND — Primary Palette */
+  --color-void: #101010;
+  --color-paper: #f5f5f0;
+  --color-electric: #4055f5;
+  --color-electric-hover: #2f44e8;
+  --color-acid: #c7ff3d;
+
+  /* ELECTRIC PLAYGROUND — Supporting Palette */
+  --color-navy: #080b20;
+  --color-graphite: #292929;
+  --color-soft-gray: #d9d9d3;
+  --color-muted-blue: #a9b8ff;
+  --color-pure-white: #ffffff;
+}
+
+:root {
+  --void-black: #101010;
+  --paper-white: #f5f5f0;
+  --electric-blue: #4055f5;
+  --acid-lime: #c7ff3d;
+  --deep-navy: #080b20;
+  --graphite: #292929;
+  --soft-gray: #d9d9d3;
+  --muted-blue: #a9b8ff;
+  --pure-white: #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--paper-white);
+    color: var(--void-black);
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle architectural grid for Deep Navy Skills playground */
+.bg-dark-grid {
+  background-image:
+    linear-gradient(to right, rgba(169, 184, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(169, 184, 255, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
