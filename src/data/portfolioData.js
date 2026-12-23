@@ -1,26 +1,26 @@
 export const PROFILE = {
-  brand: "© Code by Mario",
-  name: "Mario",
-  signature: "Mariooooooo",
+  brand: "© Code by Mario?",
+  name: "Yanuar Mario Wiecaksono",
+  signature: "Mariooooo",
   tagline:
-    "Passionate Creative Designer and Developer, dedicated to crafting innovative solutions and exceptional digital experiences through modern technologies",
-  heroTitle: "Creative Developer & Designer",
+    "Vocational IT student building web and mobile experiences through HTML, CSS, JavaScript, React JS, and React Native.",
+  heroTitle: "IT Student & Creative Developer",
   introLead:
-    "Driven by curiosity and a love for design, I create simple, functional, and visually striking digital experiences. As a student, I'm always learning and exploring new ideas.",
+    "I am a vocational high school student majoring in Information Technology with experience in website and mobile application development, as well as technology-based digital content.",
   introSecondary:
-    "The fusion of my passion for design, development, and seamless user experiences places me at the intersection of creativity and technology in the digital era.",
+    "I work on simple to intermediate web projects, including e-commerce websites, while developing UI/UX, digital content, and solutions for real users.",
   worksSubtext:
-    "HERE'S A SELECTION OF PROJECTS THAT SHOWCASE MY PASSION FOR DESIGN AND DEVELOPMENT, REFLECTING CREATIVITY AND INNOVATION.",
-  email: "hi.mario@gmail.com",
-  phone: "+91 8248669086",
-  location: "Indonesia (Editable Location)",
-  availability: "Open for creative collaborations & internships",
-  footerQuote: "your friendly chaos creator",
+    "SELECTED PROJECTS AND CASE STUDIES THAT SHOWCASE MY EXPERIENCE IN WEB DEVELOPMENT, UI/UX DESIGN, AND MOBILE INTERFACES.",
+  email: "yanuarmario09@gmail.com",
+  phone: "+62 812-686-879-10",
+  location: "Taman Sari, Setu, Bekasi, Jawa Barat",
+  availability: "Open for internships & creative collaborations",
+  footerQuote: "your friendly chaos creaaator:)",
   socials: {
     github: "https://github.com",
-    linkedin: "https://linkedin.com",
+    linkedin: "https://www.linkedin.com/in/yanuar-mario-9455a5397",
     dribbble: "https://dribbble.com",
-    instagram: "https://instagram.com",
+    instagram: "https://www.instagram.com/ynrmarioo_/",
   },
 };
 
@@ -51,27 +51,27 @@ export const HOME_PHILOSOPHY = [
 export const WHAT_I_DO = [
   {
     id: "creative-dev",
-    title: "Creative Front-End Engineering",
-    tagline: "Interactive interfaces built for 60 FPS.",
+    title: "Web Development",
+    tagline: "Responsive websites built with modern web fundamentals.",
     description:
-      "Translating editorial layouts into responsive React and Tailwind architectures with GSAP choreography and WebGL accents.",
-    deliverables: ["React & TypeScript", "GSAP & Lenis", "Design Systems", "Performance Audits"],
+      "Building practical websites and web applications using HTML, CSS, JavaScript, and React JS.",
+    deliverables: ["HTML & CSS", "JavaScript", "React JS", "Responsive Layouts"],
   },
   {
     id: "ui-systems",
-    title: "UI/UX & Editorial Design",
-    tagline: "Monochrome restraint meets expressive type.",
+    title: "UI/UX & Digital Design",
+    tagline: "Clear interfaces supported by consistent visual systems.",
     description:
-      "Designing wireframes, interactive prototypes, and high-contrast visual systems in Figma with clear typographic hierarchy.",
-    deliverables: ["Figma Prototyping", "Component Tokens", "Responsive Grids", "Visual Direction"],
+      "Developing wireframes, prototypes, posters, and interface concepts with Figma and Canva.",
+    deliverables: ["Figma", "Wireframing", "Prototyping", "Poster Design"],
   },
   {
     id: "fullstack",
-    title: "Full-Stack Web Applications",
-    tagline: "End-to-end products from API to pixel.",
+    title: "Mobile & Team Projects",
+    tagline: "Collaborative development from interface to product.",
     description:
-      "Building real-time web applications, AI-powered interfaces, and clean RESTful backends with modern databases.",
-    deliverables: ["Node.js & Express", "Database Modeling", "AI Integrations", "Cloud Deployment"],
+      "Creating mobile interface concepts with React Native while collaborating across technical and creative teams.",
+    deliverables: ["React Native", "Team Work", "Project Management", "Video Editing"],
   },
 ];
 
@@ -103,205 +103,130 @@ export const WORKING_APPROACH = [
 ];
 
 export const ABOUT_DATA = {
-  heroTitle: "Designing with curiosity, building with intent.",
-  storyTitle: "From curiosity to digital craft",
+  heroTitle: "Building digital experiences with curiosity and discipline.",
+  storyTitle: "Learning, creating, and growing",
   storyParagraphs: [
-    "My journey into web development started with a simple fascination: how a blank browser canvas can become an expressive, interactive space.",
-    "As a student and creative developer, I split my time between studying core computer science fundamentals and experimenting with modern front-end motion, typography, and interface design.",
-    "[Editable Placeholder: Add your personal origin story, school/university details, or favorite turning point here.]",
+    "I am a student at SMK Pariwisata Metland School, majoring in Information Technology. I develop websites and mobile applications using HTML, CSS, JavaScript, React JS, and React Native.",
+    "My experience includes managing social media for organizations, creating visual content and posters, completing UI/UX school assignments, and collaborating in technology and media teams.",
+    "I enjoy improving communication, time management, critical thinking, and leadership while turning technical ideas into practical digital products.",
   ],
   timeline: [
     {
-      year: "Phase 01",
-      title: "First Lines of HTML & CSS",
-      place: "Self-Taught Exploration",
-      note: "Discovered layout grids, typography, and the joy of seeing ideas come alive in the browser. [Editable milestone]",
+      year: "2024",
+      title: "Started at SMK Pariwisata Metland",
+      place: "Information Technology",
+      note: "Began studying Information Technology and developing websites, applications, and digital content.",
     },
     {
-      year: "Phase 02",
-      title: "JavaScript & React Ecosystem",
-      place: "Modern Front-End",
-      note: "Moved from static pages to component-driven applications, state management, and APIs. [Editable milestone]",
+      year: "2024",
+      title: "UI/UX & Mobile App Design",
+      place: "School Projects",
+      note: "Built interface concepts and practical UI/UX designs for school assignments.",
     },
     {
-      year: "Phase 03",
-      title: "Full-Stack & AI Interfaces",
-      place: "Product Building",
-      note: "Built full-stack chat apps, SaaS landing pages, and conversational AI clones. [Editable milestone]",
+      year: "2025",
+      title: "Organization & Public Leadership",
+      place: "Maheswara & PPPI",
+      note: "Active in Maheswara Maheswari Metland School and Putera Puteri Pelajar Indonesia.",
     },
     {
-      year: "Present",
-      title: "Creative Development & 3D Motion",
-      place: "Continuous Learning",
-      note: "Combining GSAP, Lenis, Three.js, and minimalist editorial design into memorable web experiences.",
+      year: "2025",
+      title: "Automatic Bell Project",
+      place: "BELQ Team",
+      note: "Contributed to a team project integrating backend, ESP32, and UI design.",
     },
   ],
   interests: [
-    { label: "Editorial Typography", note: "Swiss grids & expressive display type" },
-    { label: "Interactive 3D", note: "WebGL shaders & spatial geometry" },
-    { label: "UI Micro-craft", note: "Tactile buttons, cursors & transitions" },
-    { label: "AI Tooling", note: "Designing human-centered AI interfaces" },
+    { label: "Web Development", note: "Responsive interfaces and practical applications" },
+    { label: "Mobile Development", note: "Cross-platform experiences with React Native" },
+    { label: "UI/UX Design", note: "Interface concepts, prototypes, and user flows" },
+    { label: "Digital Content", note: "Poster design, social media, and video editing" },
   ],
   inspirations: [
-    "Swiss typographic posters & minimalist print magazines",
-    "High-craft interactive sports & studio storytelling sites",
-    "Clean hardware industrial design and monochrome photography",
+    "Simple, structured, and accessible digital products",
+    "Team collaboration across media and technology",
+    "Visual communication that supports clear user experiences",
   ],
   beyondCoding:
-    "Outside the code editor, I enjoy exploring visual culture, sketching UI ideas, listening to music while experimenting with layouts, and learning something new every week. [Editable personal note]",
+    "Outside development, I manage social media for organizations, create posters and digital content, participate in school events, and continue developing public speaking and leadership skills.",
   closingStatement:
-    "I believe the best digital products feel effortless to use and unmistakable to remember.",
+    "I am motivated to learn, collaborate, and adapt to real industry needs through an internship experience.",
 };
 
 export const PROJECTS = [
   {
-    id: "learnlogicify",
+    id: "automatic-bell",
     indexLabel: "01",
-    title: "Learnlogicify Landing Page",
-    category: "Web Design & EdTech",
+    title: "Automatic Bell",
+    category: "IoT & Web Integration",
     featured: true,
     year: "2025",
-    role: "UI/UX Design & Front-End",
+    role: "Backend & UI Team",
     description:
-      "A high-converting landing page for an interactive tech-career accelerator, featuring crisp typographic hierarchy, bento feature cards, and fluid scroll reveals.",
-    techStack: ["React", "Tailwind CSS", "Framer Motion"],
-    liveUrl: "https://example.com/learnlogicify",
-    sourceUrl: "https://github.com",
-    variant: "learnlogicify",
-    caseStudy: {
-      overview:
-        "Designed and built an editorial EdTech landing experience focused on clarity, trust, and clear visual progression from hero to curriculum.",
-      process:
-        "Started with wireframe hierarchy in Figma, established a clean monochrome + electric-blue token system, and built modular React sections.",
-      challenge:
-        "Presenting dense curriculum and career-track information without overwhelming first-time visitors.",
-      solution:
-        "Structured features into scannable bento cards with progressive disclosure and crisp CTA contrast.",
-    },
-  },
-  {
-    id: "winzee",
-    indexLabel: "02",
-    title: "Winzee Web Chat application",
-    category: "Full-Stack Web App",
-    featured: true,
-    year: "2025",
-    role: "Full-Stack Developer",
-    description:
-      "Real-time collaborative messaging platform with low-latency WebSocket rooms, expressive iridescent UI accents, and instant presence indicators.",
-    techStack: ["React", "Node.js", "Socket.io", "MongoDB"],
-    liveUrl: "https://example.com/winzee",
-    sourceUrl: "https://github.com",
-    variant: "winzee",
-    caseStudy: {
-      overview:
-        "Built a real-time chat application pairing fast WebSocket messaging with a bold, modern visual identity.",
-      process:
-        "Architected room-based socket events, MongoDB message persistence, and an optimistic UI message queue.",
-      challenge:
-        "Keeping message state synchronized smoothly across multiple rooms and reconnects.",
-      solution:
-        "Implemented clean event acknowledgements and lightweight client-side state reconciliation.",
-    },
-  },
-  {
-    id: "chatgpt-clone",
-    indexLabel: "03",
-    title: "ChatGPT clone",
-    category: "AI Interface",
-    featured: true,
-    year: "2025",
-    role: "Front-End & AI Integration",
-    description:
-      "Minimalist conversational AI workspace with streaming markdown responses, code syntax highlighting, prompt history, and keyboard-first navigation.",
-    techStack: ["Next.js", "TypeScript", "OpenAI API", "Tailwind CSS"],
-    liveUrl: "https://example.com/chatgpt-clone",
-    sourceUrl: "https://github.com",
-    variant: "chatgpt",
-    caseStudy: {
-      overview:
-        "Recreated a distraction-free conversational AI interface focused on typography, streaming readability, and keyboard ergonomics.",
-      process:
-        "Built streaming response handlers, markdown/code block rendering, and persistent local conversation threads.",
-      challenge:
-        "Maintaining smooth auto-scroll and zero layout jitter while tokens stream in real time.",
-      solution:
-        "Used throttled scroll anchoring and memoized message blocks to keep rendering at 60 FPS.",
-    },
-  },
-  {
-    id: "gemini-clone",
-    indexLabel: "04",
-    title: "Gemini Clone",
-    category: "AI & Motion UI",
-    featured: true,
-    year: "2025",
-    role: "Creative Front-End",
-    description:
-      "Sleek multimodal AI assistant interface inspired by Gemini's luminous aesthetic, built with responsive prompt chips and smooth streaming states.",
-    techStack: ["React", "Gemini API", "Tailwind CSS"],
-    liveUrl: "https://example.com/gemini-clone",
-    sourceUrl: "https://github.com",
-    variant: "gemini",
-    caseStudy: {
-      overview:
-        "Explored luminous dark-mode UI patterns and fluid prompt-suggestion chips for a modern AI assistant experience.",
-      process:
-        "Crafted custom SVG wave accents, responsive prompt cards, and clean API integration.",
-      challenge:
-        "Balancing dark atmospheric visuals with crisp text contrast and fast interaction.",
-      solution:
-        "Used controlled radial gradients and high-contrast typography tokens.",
-    },
-  },
-  {
-    id: "monochrome-os",
-    indexLabel: "05",
-    title: "Monochrome Studio System",
-    category: "Design System",
-    featured: false,
-    year: "2025",
-    role: "Design Systems",
-    description:
-      "An editorial component library and token architecture crafted for minimalist digital products, prioritizing contrast, rhythm, and accessibility.",
-    techStack: ["Figma", "React", "Storybook", "CSS Variables"],
-    liveUrl: "https://example.com/monochrome-os",
-    sourceUrl: "https://github.com",
-    variant: "monochrome",
-    caseStudy: {
-      overview:
-        "A reusable token and component foundation built to accelerate minimalist editorial web projects.",
-      process:
-        "Defined semantic color, spacing, and type scales in Figma and mirrored them directly into CSS custom properties.",
-      challenge:
-        "Keeping components flexible without sacrificing strict typographic consistency.",
-      solution:
-        "Created composable primitive components with constrained variant props.",
-    },
-  },
-  {
-    id: "pulse-analytics",
-    indexLabel: "06",
-    title: "Pulse Telemetry Dashboard",
-    category: "Data Visualization",
-    featured: false,
-    year: "2025",
-    role: "Front-End Engineer",
-    description:
-      "Real-time product analytics and web vitals monitor with crisp monochrome charts, electric-blue active states, and instant CSV/JSON exports.",
-    techStack: ["React", "TypeScript", "Tailwind CSS", "REST API"],
-    liveUrl: "https://example.com/pulse",
-    sourceUrl: "https://github.com",
+      "A team-built automatic school bell system integrating backend services, embedded ESP32 programming, and a practical user interface.",
+    techStack: ["Web", "Backend API", "ESP32", "UI Design"],
+    liveUrl: "",
+    sourceUrl: "",
     variant: "pulse",
     caseStudy: {
       overview:
-        "Designed a clean telemetry dashboard that strips away chart clutter in favor of clear, actionable metrics.",
+        "The BELQ team developed an integrated bell system with backend developers, embedded engineers, and UI designers contributing their own specialties.",
       process:
-        "Built responsive SVG bar visualizations, filterable date ranges, and export utilities.",
+        "The team planned the system architecture, implemented the embedded schedule behavior, designed the interface, and integrated each component.",
       challenge:
-        "Making dense time-series metrics readable on smaller tablet and mobile viewports.",
+        "Combining hardware scheduling, backend logic, and an understandable interface while keeping the system reliable and easy to use.",
       solution:
-        "Used adaptive metric summaries and clean horizontal card stacking.",
+        "Divided responsibilities across the BELQ team and used clear interface states and system roles for the final integrated solution.",
+    },
+  },
+  {
+    id: "uiux-design",
+    indexLabel: "02",
+    title: "UI/UX Design",
+    category: "UI/UX Design",
+    featured: true,
+    year: "2024",
+    role: "UI/UX Designer",
+    description:
+      "School-based UI/UX development that strengthens conceptual understanding and practical skills in interface design and user experience.",
+    techStack: ["Figma", "Wireframing", "Prototyping"],
+    liveUrl: "",
+    sourceUrl: "",
+    variant: "monochrome",
+    caseStudy: {
+      overview:
+        "Created interface concepts and design exercises to understand user flows, visual hierarchy, and practical UI systems.",
+      process:
+        "Developed wireframes and interface screens in Figma, then refined layouts and interaction patterns for school assignments.",
+      challenge:
+        "Turning a functional requirement into an interface that remains clear, consistent, and visually understandable.",
+      solution:
+        "Used structured grids, clear typography, reusable components, and purposeful interaction states.",
+    },
+  },
+  {
+    id: "mobile-app-design",
+    indexLabel: "03",
+    title: "Mobile App Design",
+    category: "Mobile UI/UX",
+    featured: true,
+    year: "2024",
+    role: "Mobile UI/UX Designer",
+    description:
+      "Mobile interface design work exploring structured layouts, navigation patterns, and responsive screen composition.",
+    techStack: ["Figma", "Mobile UI", "React Native"],
+    liveUrl: "",
+    sourceUrl: "",
+    variant: "gemini",
+    caseStudy: {
+      overview:
+        "Designed mobile-oriented interfaces while learning how layout, navigation, and hierarchy change across smaller screens.",
+      process:
+        "Created mobile screens, navigation concepts, and component patterns to support a consistent application experience.",
+      challenge:
+        "Presenting complete flows without overcrowding limited mobile screen space.",
+      solution:
+      "Applied concise hierarchy, focused actions, and reusable visual components for clearer mobile screens.",
     },
   },
 ];
@@ -333,138 +258,138 @@ export const EXPERIMENTAL_PROJECTS = [
 export const SKILL_GROUPS = [
   {
     id: "frontend",
-    title: "Front-End Development",
+    title: "Web Development",
     category: "frontend",
     description:
-      "Building responsive, accessible, and pixel-accurate interfaces with modern component architectures.",
-    tags: ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Tailwind CSS"],
+      "Building practical, responsive websites and simple to intermediate web applications.",
+    tags: ["HTML", "CSS", "JavaScript", "React JS"],
     accent: "#4055F5",
     span: "md:col-span-2",
   },
   {
     id: "styling",
-    title: "Styling & Design",
+    title: "UI/UX Design",
     category: "design",
     description:
-      "Crafting visually compelling layouts and cohesive design systems with precision spacing and typography.",
-    tags: ["Tailwind", "Figma", "CSS3", "Sass"],
+      "Creating interface concepts, wireframes, prototypes, and clear visual hierarchy.",
+    tags: ["Figma", "Wireframing", "Prototyping", "UI/UX"],
     accent: "#38BDF8",
     span: "md:col-span-1",
   },
   {
     id: "languages",
-    title: "Programming Languages",
+    title: "Mobile Development",
     category: "frontend",
     description:
-      "Writing clean, maintainable, and strongly typed logic across web and systems languages.",
-    tags: ["JavaScript", "TypeScript", "Python", "Java", "C++"],
+      "Developing cross-platform mobile experiences with React Native.",
+    tags: ["React Native", "Mobile UI", "Expo"],
     accent: "#F59E0B",
     span: "md:col-span-1",
   },
   {
     id: "backend",
-    title: "Back-End Development",
+    title: "Project Collaboration",
     category: "backend",
     description:
-      "Architecting scalable server-side APIs, authentication flows, and real-time services.",
-    tags: ["Node.js", "Express", "REST APIs", "WebSockets"],
+      "Working in technical teams across backend, embedded systems, and interface design.",
+    tags: ["Project Management", "Team Management", "ESP32", "API Basics"],
     accent: "#10B981",
     span: "md:col-span-2",
   },
   {
     id: "animations",
-    title: "Web Animations",
-    category: "frontend",
+    title: "Video Editing",
+    category: "tools",
     description:
-      "Designing purposeful micro-interactions, scroll choreography, and fluid state transitions.",
-    tags: ["GSAP", "Lenis", "Framer Motion", "CSS Keyframes"],
+      "Producing technology and organization content using structured editing workflows.",
+    tags: ["CapCut", "Video Editing", "Digital Content"],
     accent: "#A855F7",
     span: "md:col-span-1",
   },
   {
     id: "databases",
-    title: "Database Management",
-    category: "backend",
+    title: "Visual Design",
+    category: "design",
     description:
-      "Designing and querying relational and NoSQL schemas for fast, reliable data persistence.",
-    tags: ["MongoDB", "PostgreSQL", "Firebase", "MySQL"],
+      "Creating posters, social media visuals, and clear communication materials.",
+    tags: ["Canva", "Poster Design", "Social Media"],
     accent: "#22C55E",
     span: "md:col-span-1",
   },
   {
     id: "cs-core",
-    title: "Core Computer Science",
+    title: "Core Soft Skills",
     category: "tools",
     description:
-      "Strong foundation in algorithms, data structures, operating systems, and network protocols.",
-    tags: ["Operating Systems", "Networks", "OOP", "DSA"],
+      "Applying practical collaboration and communication skills in academic and organizational environments.",
+    tags: ["Leadership", "Critical Thinking", "Adaptability", "Resilience"],
     accent: "#EC4899",
     span: "md:col-span-2",
   },
   {
     id: "mobile",
-    title: "Mobile App Development",
-    category: "frontend",
+    title: "Communication",
+    category: "tools",
     description:
-      "Creating cross-platform mobile experiences with native-feeling gestures and performance.",
-    tags: ["React Native", "Expo"],
+      "Presenting ideas confidently and working effectively with teams and school communities.",
+    tags: ["Public Speaking", "Teamwork", "MC", "Collaboration"],
     accent: "#06B6D4",
     span: "md:col-span-1",
   },
   {
     id: "vcs",
-    title: "Version Control & Collaboration",
+    title: "Development Tools",
     category: "tools",
     description:
-      "Managing clean commit histories, branching workflows, and code reviews across teams.",
-    tags: ["Git", "GitHub", "PR Workflows"],
+      "Using practical tools to write code, edit interfaces, and organize projects.",
+    tags: ["Visual Studio Code", "Figma", "Canva", "CapCut"],
     accent: "#F97316",
     span: "md:col-span-1",
   },
   {
     id: "cloud",
-    title: "Cloud & Deployment",
+    title: "Time & Work Management",
     category: "tools",
     description:
-      "Shipping production apps with automated CI/CD pipelines, edge caching, and containers.",
-    tags: ["Vercel", "Netlify", "Docker", "AWS"],
+      "Managing assignments, organization events, and project timelines with structure and discipline.",
+    tags: ["Time Management", "Proactivity", "Planning", "Responsibility"],
     accent: "#4055F5",
     span: "md:col-span-1",
   },
   {
     id: "uiux",
-    title: "UI/UX Design",
-    category: "design",
+    title: "Problem Solving",
+    category: "tools",
     description:
-      "Translating user research into wireframes, interactive prototypes, and intuitive user flows.",
-    tags: ["Wireframing", "Prototyping", "Design Systems"],
+      "Analyzing requirements, reviewing solutions, and adapting to challenges in team projects.",
+    tags: ["Strong Analysis", "Critical Thinking", "Adaptability"],
     accent: "#EAB308",
     span: "md:col-span-1",
   },
   {
     id: "testing",
-    title: "Testing & Personal Growth",
+    title: "Team Leadership",
     category: "tools",
     description:
-      "Ensuring reliability through debugging, automated checks, and continuous problem solving.",
-    tags: ["Vitest", "DevTools", "Problem Solving", "Time Mgmt"],
+      "Supporting organized teamwork through leadership, responsibility, and clear communication.",
+    tags: ["Leadership", "Project Management", "Team Management"],
     accent: "#14B8A6",
     span: "md:col-span-2",
   },
 ];
 
 export const SKILLS_EXPLORING = [
-  "GLSL Shaders & Custom Post-Processing",
-  "WebGPU & High-Density Particle Systems",
-  "Accessible Design Token Automation",
-  "Edge-Rendered Full-Stack Architectures",
+  "React JS for production-ready interfaces",
+  "React Native for mobile applications",
+  "Advanced UI/UX prototyping",
+  "Professional software development workflows",
 ];
 
 export const COLLABORATION_CATEGORIES = [
-  "Creative Website",
-  "Front-End Engineering",
-  "UI/UX & Design System",
-  "Full-Stack Web App",
-  "Interactive 3D / Motion",
-  "Internship / Junior Role",
+  "Web Development",
+  "Mobile App Interface",
+  "UI/UX Design",
+  "Poster & Digital Content",
+  "School or Organization Project",
+  "Internship / PKL",
 ];
